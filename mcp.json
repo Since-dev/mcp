@@ -3,17 +3,7 @@
   "mcpServers": {
     "since": {
       "type": "streamable-http",
-      "url": "https://api.since.dev/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://api.since.dev/mcp"
     }
   }
 }
