@@ -159,6 +159,8 @@ Treat `unknown` and `needs_review` as not settled, never as fine.
 - Documentation: [https://since.dev/docs](https://since.dev/docs), including the [MCP reference](https://since.dev/docs#mcp)
 - Questions about this connection: [open an issue](https://github.com/since-dev/mcp/issues)
 - Email: [support@since.dev](mailto:support@since.dev)
+- Privacy policy: [https://since.dev/privacy](https://since.dev/privacy)
+- Terms: [https://since.dev/terms](https://since.dev/terms)
 
 ## License
 
