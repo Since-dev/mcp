@@ -30,7 +30,7 @@ Since.dev is a hosted remote MCP server over Streamable HTTP. There is nothing t
    ```
 
    Never write the key into a file in the repository.
-4. Confirm it works: list the tools. You should see `whats_changed`, `check_code` and `fix_code`.
+4. Confirm it works: list the tools. You should see `whats_changed`, `check_code`, `fix_code` and `list_watches`.
 5. Try one call, for example `check_code` with `{ "model": "gpt-4o-mini-2024-07-18" }`, and show the user the answer.
 
 ## Using it well
